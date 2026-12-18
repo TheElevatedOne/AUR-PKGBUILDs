@@ -10,6 +10,8 @@ Collection of the packages I am maintaining on AUR
   - [beluga-bin](#beluga-bin)
   - [beluga-git](#beluga-git)
   - [blockfont-git](#blockfont-git)
+  - [booru-grabber-bin](#booru-grabber-bin)
+  - [booru-grabber-git](#booru-grabber-git)
   - [ddc-controls-bin](#ddc-controls-bin)
   - [ddc-controls-git](#ddc-controls-git)
   - [ghost-dl-bin](#ghost-dl-bin)
@@ -81,6 +83,22 @@ Collection of the packages I am maintaining on AUR
 
 - ***C shared library that renders text using a 6x5 grid of ASCII blocks, with scaling and ANSI colors.***
 - **Github Repository:** https://github.com/TheElevatedOne/blockfont.h
+- **Reason for Packaging:** My own project.
+
+### booru-grabber-bin
+
+[![booru-grabber-bin workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/booru-grabber-bin.yml?style=for-the-badge&logo=git&label=booru-grabber-bin&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/booru-grabber-bin.yml) [![booru-grabber-bin AUR version](https://img.shields.io/aur/version/booru-grabber-bin?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/booru-grabber-bin)
+
+- ***Imageboard/booru downloader with powerful file naming, GTK 4 rewrite of Grabber, prebuilt.***
+- **Github Repository:** https://github.com/TheElevatedOne/booru-grabber
+- **Reason for Packaging:** My own project.
+
+### booru-grabber-git
+
+[![booru-grabber-git workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/booru-grabber-git.yml?style=for-the-badge&logo=git&label=booru-grabber-git&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/booru-grabber-git.yml) [![booru-grabber-git AUR version](https://img.shields.io/aur/version/booru-grabber-git?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/booru-grabber-git)
+
+- ***Imageboard/booru downloader with powerful file naming, GTK 4 rewrite of Grabber, git version.***
+- **Github Repository:** https://github.com/TheElevatedOne/booru-grabber
 - **Reason for Packaging:** My own project.
 
 ### ddc-controls-bin
