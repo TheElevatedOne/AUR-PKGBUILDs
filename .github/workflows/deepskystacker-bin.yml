@@ -21,7 +21,7 @@ jobs:
     steps:
       - name: Install Tools
         run: |
-          pacman -Syu --noconfirm git openssh github-cli jq
+          pacman -Syu --noconfirm git openssh jq github-cli pacman-contrib
 
       - uses: actions/checkout@v4
         with:
@@ -38,37 +38,54 @@ jobs:
       - name: Check for a new version
         id: check
         run: |
-          VERSION_GIT="$(gh api 'repos/deepskystacker/DSS/releases/latest' --jq ".tag_name")"
-          VERSION_AUR="$(cat "${GITHUB_WORKSPACE}/${{ env.PKGNAME }}/PKGBUILD" | grep '^pkgver=' | cut -d= -f2 | sed 's/^"//;s/"$//')"
-          
+          TAG="$(gh api 'repos/TheElevatedOne/DSSP/releases/latest' --jq '.tag_name')"
+          VERSION_GIT="$(sed 's/^v//' <<< "${TAG}")"
+          VERSION_AUR="$(grep '^pkgver=' "${GITHUB_WORKSPACE}/${{ env.PKGNAME }}/PKGBUILD" | cut -d= -f2 | tr -d '"')"
+
+          echo "[INFO] TAG: ${TAG}"
           echo "[INFO] GIT VERSION: ${VERSION_GIT}"
           echo "[INFO] AUR VERSION: ${VERSION_AUR}"
 
           if [[ "${VERSION_GIT}" != "${VERSION_AUR}" ]]; then
             echo "${VERSION_GIT}" > /home/VERSION
+            echo "${TAG}" > /home/TAG
+            echo "to ${VERSION_GIT}" > /home/MESSAGE
+            touch /home/BUMP
+            echo "change=true" >> "$GITHUB_OUTPUT"
+          # Same version: push a PKGBUILD edited here (packaging change, pkgrel bump) to the AUR
+          elif ! curl -fsSL "https://aur.archlinux.org/cgit/aur.git/plain/PKGBUILD?h=${{ env.PKGNAME }}" \
+              | cmp -s - "${GITHUB_WORKSPACE}/${{ env.PKGNAME }}/PKGBUILD"; then
+            echo "[INFO] PKGBUILD differs from the AUR"
+            echo "packaging" > /home/MESSAGE
             echo "change=true" >> "$GITHUB_OUTPUT"
           else
             echo "change=false" >> "$GITHUB_OUTPUT"
           fi
-      
+
       - name: Back-up Original PKGBUILD in Case of Failure
         run: |
           cp -r "${GITHUB_WORKSPACE}/${{ env.PKGNAME }}" /home
 
-      - name: Regenerate .SRCINFO (runs pkgver() against latest upstream)
+      - name: Update PKGBUILD and regenerate .SRCINFO
         if: steps.check.outputs.change == 'true'
         run: |
           useradd -m -s /bin/bash builder 2>/dev/null || true
           mkdir -p /home/builder/build
+
           cp -a "${GITHUB_WORKSPACE}/${{ env.PKGNAME }}/." /home/builder/build/
-          sed -i 's/^pkgver=.*/pkgver='"$(cat /home/VERSION)"'/' /home/builder/build/PKGBUILD
+          cd /home/builder/build
+          if [ -f /home/BUMP ]; then
+            VERSION="$(cat /home/VERSION)"
+            sed -i "s/^pkgver=.*/pkgver=${VERSION}/" PKGBUILD
+            sed -i "s/^pkgrel=.*/pkgrel=1/" PKGBUILD
+          fi
+
           chown -R builder:builder /home/builder/build
           runuser -u builder -- bash -lc '
             cd /home/builder/build
+            updpkgsums
             makepkg --printsrcinfo > .SRCINFO
           '
-          # cp /home/builder/build/.SRCINFO "${GITHUB_WORKSPACE}/${{ env.PKGNAME }}/.SRCINFO"
-          # cp /home/builder/build/PKGBUILD "${GITHUB_WORKSPACE}/${{ env.PKGNAME }}/PKGBUILD"
 
       - name: Push to AUR (if changed)
         id: aur-push
@@ -78,14 +95,12 @@ jobs:
         run: |
           cd "${GITHUB_WORKSPACE}/${{ env.PKGNAME }}"
 
-          # Start a clean temporary repo for AUR
           rm -rf .git .SRCINFO PKGBUILD
           git init
           git remote add aur "ssh://aur@aur.archlinux.org/${{ env.PKGNAME }}.git"
           for i in 1 2 3 4 5; do git fetch aur && break; [ "$i" = 5 ] && exit 1; sleep $((i * 15)); done
           git checkout -b master aur/master
 
-          # Copy the updated files (now at the real root)
           cp /home/builder/build/PKGBUILD .
           cp /home/builder/build/.SRCINFO .
 
@@ -96,11 +111,10 @@ jobs:
           if git diff --cached --quiet; then
             echo "AUR is already up to date"
           else
-            git commit -m "chore: update ${{ env.PKGNAME }} pkgver from upstream git"
+            git commit -m "chore: update ${{ env.PKGNAME }} $(cat /home/MESSAGE)"
             git push aur HEAD:master
           fi
 
-          # Clean up so the main repo stays clean
           rm -rf .git
 
       - name: Commit to GitHub (if changed)
@@ -111,7 +125,11 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
-          git commit -m "chore: update ${{ env.PKGNAME }} pkgver from upstream git"
+          if git diff --cached --quiet; then
+            echo "GitHub is already up to date"
+            exit 0
+          fi
+          git commit -m "chore: update ${{ env.PKGNAME }} $(cat /home/MESSAGE)"
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD && break; [ "$i" = 5 ] && exit 1; sleep $((i * 5)); done
 
       - name: Cleanup in Case of Failure
@@ -127,7 +145,6 @@ jobs:
 
           git add "${{ env.PKGNAME }}/PKGBUILD" "${{ env.PKGNAME }}/.SRCINFO" || true
 
-          # Only commit when there are actual changes
           if ! git diff --cached --quiet; then
             git commit -m "chore: cleanup of ${{ env.PKGNAME }} after workflow failure"
             git pull --rebase

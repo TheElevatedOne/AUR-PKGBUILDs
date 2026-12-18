@@ -39,6 +39,7 @@ Collection of the packages I am maintaining on AUR
   - [astra-music-git](#astra-music-git)
   - [booruflow-bin](#booruflow-bin)
   - [deepskystacker-bin](#deepskystacker-bin)
+  - [deepskystacker-git](#deepskystacker-git)
   - [grok-desktop-bin](#grok-desktop-bin)
   - [millennium-bin](#millennium-bin)
   - [starnet2-bin](#starnet2-bin)
@@ -312,10 +313,21 @@ Collection of the packages I am maintaining on AUR
 
 <a href="https://github.com/TheElevatedOne/AUR-PKGBUILDs/blob/main/.github/assets/deepskystacker-bin.png"><img width=50% src="https://github.com/TheElevatedOne/AUR-PKGBUILDs/blob/main/.github/assets/deepskystacker-bin.png?raw=true"></a>
 
-- ***A tool for astrophotographers that simplifies all the pre-processing steps of deep sky pictures.***
+- ***A tool for astrophotographers that simplifies all the pre-processing steps of deep sky pictures, prebuilt with its own Qt.***
 - **Github Repository:** https://github.com/deepskystacker/DSS
+- **Packaged From:** https://github.com/TheElevatedOne/DSSP (portable builds of the upstream releases)
 - **Website:** http://deepskystacker.free.fr/english/index.html
 - **Reason for Packaging:** Used it a lot on Windows, then a lot via Wine. Linux version should be on the AUR.
+
+### deepskystacker-git
+
+[![deepskystacker-git workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/deepskystacker-git.yml?style=for-the-badge&logo=git&label=deepskystacker-git&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/deepskystacker-git.yml) [![deepskystacker-git AUR version](https://img.shields.io/aur/version/deepskystacker-git?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/deepskystacker-git)
+
+- ***A tool for astrophotographers that simplifies all the pre-processing steps of deep sky pictures, built from source against the system Qt.***
+- **Github Repository:** https://github.com/deepskystacker/DSS
+- **Packaged From:** https://github.com/TheElevatedOne/DSSP (build scripts, with the upstream sources as a submodule)
+- **Website:** http://deepskystacker.free.fr/english/index.html
+- **Reason for Packaging:** Same as deepskystacker-bin, for those who want it compiled against their own libraries.
 
 ### grok-desktop-bin
 
