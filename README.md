@@ -9,6 +9,8 @@ Collection of the packages I am maintaining on AUR
   - [7zipl-git](#7zipl-git)
   - [beluga-bin](#beluga-bin)
   - [beluga-git](#beluga-git)
+  - [better-selector-bin](#better-selector-bin)
+  - [better-selector-git](#better-selector-git)
   - [blockfont-git](#blockfont-git)
   - [booru-grabber-bin](#booru-grabber-bin)
   - [booru-grabber-git](#booru-grabber-git)
@@ -78,6 +80,22 @@ Collection of the packages I am maintaining on AUR
 
 - ***File manager written with plain GTK 4, a rewrite of KDE Dolphin without Qt or KDE Frameworks, git version.***
 - **Github Repository:** https://github.com/TheElevatedOne/beluga
+- **Reason for Packaging:** My own project.
+
+### better-selector-bin
+
+[![better-selector-bin workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/better-selector-bin.yml?style=for-the-badge&logo=git&label=better-selector-bin&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/better-selector-bin.yml) [![better-selector-bin AUR version](https://img.shields.io/aur/version/better-selector-bin?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/better-selector-bin)
+
+- ***Screen-share picker for xdg-desktop-portal-hyprland that remembers what each app shares, prebuilt.***
+- **Github Repository:** https://github.com/TheElevatedOne/better-selector
+- **Reason for Packaging:** My own project.
+
+### better-selector-git
+
+[![better-selector-git workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/better-selector-git.yml?style=for-the-badge&logo=git&label=better-selector-git&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/better-selector-git.yml) [![better-selector-git AUR version](https://img.shields.io/aur/version/better-selector-git?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/better-selector-git)
+
+- ***Screen-share picker for xdg-desktop-portal-hyprland that remembers what each app shares, git version.***
+- **Github Repository:** https://github.com/TheElevatedOne/better-selector
 - **Reason for Packaging:** My own project.
 
 ### blockfont-git
