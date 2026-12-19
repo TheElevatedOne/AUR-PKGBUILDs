@@ -12,6 +12,8 @@ Collection of the packages I am maintaining on AUR
   - [blockfont-git](#blockfont-git)
   - [booru-grabber-bin](#booru-grabber-bin)
   - [booru-grabber-git](#booru-grabber-git)
+  - [cc-manager-bin](#cc-manager-bin)
+  - [cc-manager-git](#cc-manager-git)
   - [ddc-controls-bin](#ddc-controls-bin)
   - [ddc-controls-git](#ddc-controls-git)
   - [ghost-dl-bin](#ghost-dl-bin)
@@ -100,6 +102,22 @@ Collection of the packages I am maintaining on AUR
 
 - ***Imageboard/booru downloader with powerful file naming, GTK 4 rewrite of Grabber, git version.***
 - **Github Repository:** https://github.com/TheElevatedOne/booru-grabber
+- **Reason for Packaging:** My own project.
+
+### cc-manager-bin
+
+[![cc-manager-bin workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/cc-manager-bin.yml?style=for-the-badge&logo=git&label=cc-manager-bin&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/cc-manager-bin.yml) [![cc-manager-bin AUR version](https://img.shields.io/aur/version/cc-manager-bin?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/cc-manager-bin)
+
+- ***Terminal dashboard that runs all your Claude Code sessions in one terminal, hosted by tmux, prebuilt.***
+- **Github Repository:** https://github.com/TheElevatedOne/cc-manager
+- **Reason for Packaging:** My own project.
+
+### cc-manager-git
+
+[![cc-manager-git workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/cc-manager-git.yml?style=for-the-badge&logo=git&label=cc-manager-git&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/cc-manager-git.yml) [![cc-manager-git AUR version](https://img.shields.io/aur/version/cc-manager-git?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/cc-manager-git)
+
+- ***Terminal dashboard that runs all your Claude Code sessions in one terminal, hosted by tmux, git version.***
+- **Github Repository:** https://github.com/TheElevatedOne/cc-manager
 - **Reason for Packaging:** My own project.
 
 ### ddc-controls-bin
