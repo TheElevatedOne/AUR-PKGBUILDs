@@ -16,6 +16,7 @@ depends=(
 makedepends=('cargo' 'git')
 optdepends=(
   'claude-code: the program whose sessions are managed, if not installed another way'
+  'libnotify: desktop notifications'
 )
 provides=("$_pkgname")
 conflicts=("$_pkgname")
