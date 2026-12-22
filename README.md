@@ -27,6 +27,8 @@ Collection of the packages I am maintaining on AUR
   - [lib32-reshade-linux-bin](#lib32-reshade-linux-bin)
   - [lib32-reshade-linux-git](#lib32-reshade-linux-git)
   - [libddcci-git](#libddcci-git)
+  - [limitbatt-bin](#limitbatt-bin)
+  - [limitbatt-git](#limitbatt-git)
   - [opencal-bin](#opencal-bin)
   - [opencal-git](#opencal-git)
   - [qimgv-gtk-bin](#qimgv-gtk-bin)
@@ -224,6 +226,22 @@ Collection of the packages I am maintaining on AUR
 
 - ***DDC/CI (VESA MCCS) C Library.***
 - **Github Repository:** https://github.com/TheElevatedOne/libddcci
+- **Reason for Packaging:** My own project.
+
+### limitbatt-bin
+
+[![limitbatt-bin workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/limitbatt-bin.yml?style=for-the-badge&logo=git&label=limitbatt-bin&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/limitbatt-bin.yml) [![limitbatt-bin AUR version](https://img.shields.io/aur/version/limitbatt-bin?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/limitbatt-bin)
+
+- ***Set a battery charge limit on a laptop and keep it over boot, sleep and battery swaps, prebuilt.***
+- **Github Repository:** https://github.com/TheElevatedOne/limitbatt
+- **Reason for Packaging:** My own project.
+
+### limitbatt-git
+
+[![limitbatt-git workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/limitbatt-git.yml?style=for-the-badge&logo=git&label=limitbatt-git&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/limitbatt-git.yml) [![limitbatt-git AUR version](https://img.shields.io/aur/version/limitbatt-git?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/limitbatt-git)
+
+- ***Set a battery charge limit on a laptop and keep it over boot, sleep and battery swaps, git version.***
+- **Github Repository:** https://github.com/TheElevatedOne/limitbatt
 - **Reason for Packaging:** My own project.
 
 ### opencal-bin
