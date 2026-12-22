@@ -7,6 +7,8 @@ Collection of the packages I am maintaining on AUR
 - [My Packages](#my-packages)
   - [7zipl-bin](#7zipl-bin)
   - [7zipl-git](#7zipl-git)
+  - [audio-tagger-bin](#audio-tagger-bin)
+  - [audio-tagger-git](#audio-tagger-git)
   - [beluga-bin](#beluga-bin)
   - [beluga-git](#beluga-git)
   - [better-selector-bin](#better-selector-bin)
@@ -66,6 +68,22 @@ Collection of the packages I am maintaining on AUR
 
 - ***7-Zip File Manager for Linux with a plain GTK 4 interface, using the system 7-Zip library, git version.***
 - **Github Repository:** https://github.com/TheElevatedOne/7zipl
+- **Reason for Packaging:** My own project.
+
+### audio-tagger-bin
+
+[![audio-tagger-bin workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/audio-tagger-bin.yml?style=for-the-badge&logo=git&label=audio-tagger-bin&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/audio-tagger-bin.yml) [![audio-tagger-bin AUR version](https://img.shields.io/aur/version/audio-tagger-bin?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/audio-tagger-bin)
+
+- ***Mp3tag-style tag editor for audio files with ReplayGain, a GTK 3 program and a CLI, prebuilt.***
+- **Github Repository:** https://github.com/TheElevatedOne/audio-tagger
+- **Reason for Packaging:** My own project.
+
+### audio-tagger-git
+
+[![audio-tagger-git workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/audio-tagger-git.yml?style=for-the-badge&logo=git&label=audio-tagger-git&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/audio-tagger-git.yml) [![audio-tagger-git AUR version](https://img.shields.io/aur/version/audio-tagger-git?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/audio-tagger-git)
+
+- ***Mp3tag-style tag editor for audio files with ReplayGain, a GTK 3 program and a CLI, git version.***
+- **Github Repository:** https://github.com/TheElevatedOne/audio-tagger
 - **Reason for Packaging:** My own project.
 
 ### beluga-bin
