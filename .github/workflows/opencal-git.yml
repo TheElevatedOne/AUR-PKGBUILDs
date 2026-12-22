@@ -79,7 +79,7 @@ jobs:
         run: |
           cd "${GITHUB_WORKSPACE}/${{ env.PKGNAME }}"
 
-          rm -rf .git .SRCINFO PKGBUILD
+          rm -rf .git .SRCINFO PKGBUILD .gitignore
           git init
           git remote add aur "ssh://aur@aur.archlinux.org/${{ env.PKGNAME }}.git"
           for i in 1 2 3 4 5; do git fetch aur && break; [ "$i" = 5 ] && exit 1; sleep $((i * 15)); done
