@@ -28,6 +28,7 @@ Collection of the packages I am maintaining on AUR
   - [k86-software-git](#k86-software-git)
   - [lib32-reshade-linux-bin](#lib32-reshade-linux-bin)
   - [lib32-reshade-linux-git](#lib32-reshade-linux-git)
+  - [libddcci-bin](#libddcci-bin)
   - [libddcci-git](#libddcci-git)
   - [limitbatt-bin](#limitbatt-bin)
   - [limitbatt-git](#limitbatt-git)
@@ -239,6 +240,14 @@ Collection of the packages I am maintaining on AUR
 - ***32-bit Vulkan layer of ReShade for Linux, for 32-bit native and Proton games (needs reshade-linux), git version.***
 - **Github Repository:** https://github.com/TheElevatedOne/reshade-linux
 - **Reason for Packaging:** My own project, a Linux port of crosire's ReShade.
+
+### libddcci-bin
+
+[![libddcci-bin workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/libddcci-bin.yml?style=for-the-badge&logo=git&label=libddcci-bin&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/libddcci-bin.yml) [![libddcci-bin AUR version](https://img.shields.io/aur/version/libddcci-bin?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/libddcci-bin)
+
+- ***DDC/CI (VESA MCCS) C Library, prebuilt.***
+- **Github Repository:** https://github.com/TheElevatedOne/libddcci
+- **Reason for Packaging:** My own project.
 
 ### libddcci-git
 
