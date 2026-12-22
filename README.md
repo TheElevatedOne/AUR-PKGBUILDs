@@ -39,6 +39,8 @@ Collection of the packages I am maintaining on AUR
   - [reshade-linux-git](#reshade-linux-git)
   - [rossat-swarm-bin](#rossat-swarm-bin)
   - [rossat-swarm-git](#rossat-swarm-git)
+  - [sda-gtk4-bin](#sda-gtk4-bin)
+  - [sda-gtk4-git](#sda-gtk4-git)
   - [waycentral-bin](#waycentral-bin)
   - [waycentral-git](#waycentral-git)
   - [wayweather-bin](#wayweather-bin)
@@ -324,6 +326,22 @@ Collection of the packages I am maintaining on AUR
 
 - ***Open re-implementation of ROCCAT Swarm (GUI, CLI, library) for the Kone AIMO Remastered, git version.***
 - **Github Repository:** https://github.com/TheElevatedOne/rossat-swarm
+- **Reason for Packaging:** My own project.
+
+### sda-gtk4-bin
+
+[![sda-gtk4-bin workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/sda-gtk4-bin.yml?style=for-the-badge&logo=git&label=sda-gtk4-bin&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/sda-gtk4-bin.yml) [![sda-gtk4-bin AUR version](https://img.shields.io/aur/version/sda-gtk4-bin?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/sda-gtk4-bin)
+
+- ***Choose which application opens which type of file: a GTK 4 rewrite of selectdefaultapplication, prebuilt.***
+- **Github Repository:** https://github.com/TheElevatedOne/selectdefaultapplication-gtk4
+- **Reason for Packaging:** My own project.
+
+### sda-gtk4-git
+
+[![sda-gtk4-git workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/sda-gtk4-git.yml?style=for-the-badge&logo=git&label=sda-gtk4-git&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/sda-gtk4-git.yml) [![sda-gtk4-git AUR version](https://img.shields.io/aur/version/sda-gtk4-git?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/sda-gtk4-git)
+
+- ***Choose which application opens which type of file: a GTK 4 rewrite of selectdefaultapplication, git version.***
+- **Github Repository:** https://github.com/TheElevatedOne/selectdefaultapplication-gtk4
 - **Reason for Packaging:** My own project.
 
 ### waycentral-bin
