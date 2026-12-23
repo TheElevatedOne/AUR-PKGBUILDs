@@ -32,6 +32,8 @@ Collection of the packages I am maintaining on AUR
   - [libddcci-git](#libddcci-git)
   - [limitbatt-bin](#limitbatt-bin)
   - [limitbatt-git](#limitbatt-git)
+  - [localsend-gtk-bin](#localsend-gtk-bin)
+  - [localsend-gtk-git](#localsend-gtk-git)
   - [opencal-bin](#opencal-bin)
   - [opencal-git](#opencal-git)
   - [qimgv-gtk-bin](#qimgv-gtk-bin)
@@ -273,6 +275,22 @@ Collection of the packages I am maintaining on AUR
 
 - ***Set a battery charge limit on a laptop and keep it over boot, sleep and battery swaps, git version.***
 - **Github Repository:** https://github.com/TheElevatedOne/limitbatt
+- **Reason for Packaging:** My own project.
+
+### localsend-gtk-bin
+
+[![localsend-gtk-bin workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/localsend-gtk-bin.yml?style=for-the-badge&logo=git&label=localsend-gtk-bin&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/localsend-gtk-bin.yml) [![localsend-gtk-bin AUR version](https://img.shields.io/aur/version/localsend-gtk-bin?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/localsend-gtk-bin)
+
+- ***Share files to nearby devices, GTK 4 rewrite of the LocalSend desktop app, prebuilt.***
+- **Github Repository:** https://github.com/TheElevatedOne/localsend-gtk
+- **Reason for Packaging:** My own project.
+
+### localsend-gtk-git
+
+[![localsend-gtk-git workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/localsend-gtk-git.yml?style=for-the-badge&logo=git&label=localsend-gtk-git&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/localsend-gtk-git.yml) [![localsend-gtk-git AUR version](https://img.shields.io/aur/version/localsend-gtk-git?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/localsend-gtk-git)
+
+- ***Share files to nearby devices, GTK 4 rewrite of the LocalSend desktop app, git version.***
+- **Github Repository:** https://github.com/TheElevatedOne/localsend-gtk
 - **Reason for Packaging:** My own project.
 
 ### opencal-bin
