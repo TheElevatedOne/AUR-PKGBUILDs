@@ -16,6 +16,8 @@ Collection of the packages I am maintaining on AUR
   - [blockfont-git](#blockfont-git)
   - [booru-grabber-bin](#booru-grabber-bin)
   - [booru-grabber-git](#booru-grabber-git)
+  - [bulwark-bin](#bulwark-bin)
+  - [bulwark-git](#bulwark-git)
   - [cc-manager-bin](#cc-manager-bin)
   - [cc-manager-git](#cc-manager-git)
   - [ddc-controls-bin](#ddc-controls-bin)
@@ -147,6 +149,22 @@ Collection of the packages I am maintaining on AUR
 
 - ***Imageboard/booru downloader with powerful file naming, GTK 4 rewrite of Grabber, git version.***
 - **Github Repository:** https://github.com/TheElevatedOne/booru-grabber
+- **Reason for Packaging:** My own project.
+
+### bulwark-bin
+
+[![bulwark-bin workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/bulwark-bin.yml?style=for-the-badge&logo=git&label=bulwark-bin&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/bulwark-bin.yml) [![bulwark-bin AUR version](https://img.shields.io/aur/version/bulwark-bin?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/bulwark-bin)
+
+- ***Configuration tool for the GameSir G7 Pro controller, over its cable or 2.4 GHz dongle, prebuilt.***
+- **Github Repository:** https://github.com/TheElevatedOne/bulwark
+- **Reason for Packaging:** My own project.
+
+### bulwark-git
+
+[![bulwark-git workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/bulwark-git.yml?style=for-the-badge&logo=git&label=bulwark-git&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/bulwark-git.yml) [![bulwark-git AUR version](https://img.shields.io/aur/version/bulwark-git?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/bulwark-git)
+
+- ***Configuration tool for the GameSir G7 Pro controller, over its cable or 2.4 GHz dongle, git version.***
+- **Github Repository:** https://github.com/TheElevatedOne/bulwark
 - **Reason for Packaging:** My own project.
 
 ### cc-manager-bin
