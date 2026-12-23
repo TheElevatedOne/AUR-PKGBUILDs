@@ -42,6 +42,8 @@ Collection of the packages I am maintaining on AUR
   - [rossat-swarm-git](#rossat-swarm-git)
   - [sda-gtk4-bin](#sda-gtk4-bin)
   - [sda-gtk4-git](#sda-gtk4-git)
+  - [swapmaid-bin](#swapmaid-bin)
+  - [swapmaid-git](#swapmaid-git)
   - [waycentral-bin](#waycentral-bin)
   - [waycentral-git](#waycentral-git)
   - [wayweather-bin](#wayweather-bin)
@@ -351,6 +353,22 @@ Collection of the packages I am maintaining on AUR
 
 - ***Choose which application opens which type of file: a GTK 4 rewrite of selectdefaultapplication, git version.***
 - **Github Repository:** https://github.com/TheElevatedOne/selectdefaultapplication-gtk4
+- **Reason for Packaging:** My own project.
+
+### swapmaid-bin
+
+[![swapmaid-bin workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/swapmaid-bin.yml?style=for-the-badge&logo=git&label=swapmaid-bin&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/swapmaid-bin.yml) [![swapmaid-bin AUR version](https://img.shields.io/aur/version/swapmaid-bin?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/swapmaid-bin)
+
+- ***Move swap back into RAM, by hand or with a service once memory use has settled, prebuilt.***
+- **Github Repository:** https://github.com/TheElevatedOne/SwapMaid
+- **Reason for Packaging:** My own project.
+
+### swapmaid-git
+
+[![swapmaid-git workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/swapmaid-git.yml?style=for-the-badge&logo=git&label=swapmaid-git&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/swapmaid-git.yml) [![swapmaid-git AUR version](https://img.shields.io/aur/version/swapmaid-git?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/swapmaid-git)
+
+- ***Move swap back into RAM, by hand or with a service once memory use has settled, git version.***
+- **Github Repository:** https://github.com/TheElevatedOne/SwapMaid
 - **Reason for Packaging:** My own project.
 
 ### waycentral-bin
