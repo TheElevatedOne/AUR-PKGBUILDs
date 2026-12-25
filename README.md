@@ -24,6 +24,8 @@ Collection of the packages I am maintaining on AUR
   - [ddc-controls-git](#ddc-controls-git)
   - [ghost-dl-bin](#ghost-dl-bin)
   - [ghost-dl-git](#ghost-dl-git)
+  - [hypr-recover-bin](#hypr-recover-bin)
+  - [hypr-recover-git](#hypr-recover-git)
   - [hyprdown-bin](#hyprdown-bin)
   - [hyprdown-git](#hyprdown-git)
   - [k86-software-bin](#k86-software-bin)
@@ -213,6 +215,22 @@ Collection of the packages I am maintaining on AUR
 
 - ***Kingdom Hearts Insider Game OST Archive Downloader CLI/TUI, git version.***
 - **Github Repository:** https://github.com/TheElevatedOne/ghost-dl
+- **Reason for Packaging:** My own project.
+
+### hypr-recover-bin
+
+[![hypr-recover-bin workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/hypr-recover-bin.yml?style=for-the-badge&logo=git&label=hypr-recover-bin&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/hypr-recover-bin.yml) [![hypr-recover-bin AUR version](https://img.shields.io/aur/version/hypr-recover-bin?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/hypr-recover-bin)
+
+- ***Recover Hyprland from safe mode after a crash and restart crashed apps, prebuilt.***
+- **Github Repository:** https://github.com/TheElevatedOne/hypr-recover
+- **Reason for Packaging:** My own project.
+
+### hypr-recover-git
+
+[![hypr-recover-git workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/hypr-recover-git.yml?style=for-the-badge&logo=git&label=hypr-recover-git&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/hypr-recover-git.yml) [![hypr-recover-git AUR version](https://img.shields.io/aur/version/hypr-recover-git?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/hypr-recover-git)
+
+- ***Recover Hyprland from safe mode after a crash and restart crashed apps, git version.***
+- **Github Repository:** https://github.com/TheElevatedOne/hypr-recover
 - **Reason for Packaging:** My own project.
 
 ### hyprdown-bin
