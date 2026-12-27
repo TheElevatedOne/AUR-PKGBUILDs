@@ -18,6 +18,8 @@ Collection of the packages I am maintaining on AUR
   - [booru-grabber-git](#booru-grabber-git)
   - [bulwark-bin](#bulwark-bin)
   - [bulwark-git](#bulwark-git)
+  - [cc-hw-bin](#cc-hw-bin)
+  - [cc-hw-git](#cc-hw-git)
   - [cc-manager-bin](#cc-manager-bin)
   - [cc-manager-git](#cc-manager-git)
   - [ddc-controls-bin](#ddc-controls-bin)
@@ -167,6 +169,22 @@ Collection of the packages I am maintaining on AUR
 
 - ***Configuration tool for the GameSir G7 Pro controller, over its cable or 2.4 GHz dongle, git version.***
 - **Github Repository:** https://github.com/TheElevatedOne/bulwark
+- **Reason for Packaging:** My own project.
+
+### cc-hw-bin
+
+[![cc-hw-bin workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/cc-hw-bin.yml?style=for-the-badge&logo=git&label=cc-hw-bin&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/cc-hw-bin.yml) [![cc-hw-bin AUR version](https://img.shields.io/aur/version/cc-hw-bin?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/cc-hw-bin)
+
+- ***Books RAM, CPU threads and GPU for the jobs of several Claude Code sessions on one computer, prebuilt.***
+- **Github Repository:** https://github.com/TheElevatedOne/claude-hw-sharing
+- **Reason for Packaging:** My own project.
+
+### cc-hw-git
+
+[![cc-hw-git workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/cc-hw-git.yml?style=for-the-badge&logo=git&label=cc-hw-git&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/cc-hw-git.yml) [![cc-hw-git AUR version](https://img.shields.io/aur/version/cc-hw-git?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/cc-hw-git)
+
+- ***Books RAM, CPU threads and GPU for the jobs of several Claude Code sessions on one computer, git version.***
+- **Github Repository:** https://github.com/TheElevatedOne/claude-hw-sharing
 - **Reason for Packaging:** My own project.
 
 ### cc-manager-bin
