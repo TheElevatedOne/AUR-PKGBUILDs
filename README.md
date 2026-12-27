@@ -22,6 +22,8 @@ Collection of the packages I am maintaining on AUR
   - [cc-hw-git](#cc-hw-git)
   - [cc-manager-bin](#cc-manager-bin)
   - [cc-manager-git](#cc-manager-git)
+  - [cc-multitool-bin](#cc-multitool-bin)
+  - [cc-multitool-git](#cc-multitool-git)
   - [ddc-controls-bin](#ddc-controls-bin)
   - [ddc-controls-git](#ddc-controls-git)
   - [ghost-dl-bin](#ghost-dl-bin)
@@ -201,6 +203,22 @@ Collection of the packages I am maintaining on AUR
 
 - ***Terminal dashboard that runs all your Claude Code sessions in one terminal, hosted by tmux, git version.***
 - **Github Repository:** https://github.com/TheElevatedOne/cc-manager
+- **Reason for Packaging:** My own project.
+
+### cc-multitool-bin
+
+[![cc-multitool-bin workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/cc-multitool-bin.yml?style=for-the-badge&logo=git&label=cc-multitool-bin&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/cc-multitool-bin.yml) [![cc-multitool-bin AUR version](https://img.shields.io/aur/version/cc-multitool-bin?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/cc-multitool-bin)
+
+- ***Installer for a way to use Claude Code: preferences, hooks, skills and settings from a menu, prebuilt.***
+- **Github Repository:** https://github.com/TheElevatedOne/cc-multitool
+- **Reason for Packaging:** My own project.
+
+### cc-multitool-git
+
+[![cc-multitool-git workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/cc-multitool-git.yml?style=for-the-badge&logo=git&label=cc-multitool-git&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/cc-multitool-git.yml) [![cc-multitool-git AUR version](https://img.shields.io/aur/version/cc-multitool-git?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/cc-multitool-git)
+
+- ***Installer for a way to use Claude Code: preferences, hooks, skills and settings from a menu, git version.***
+- **Github Repository:** https://github.com/TheElevatedOne/cc-multitool
 - **Reason for Packaging:** My own project.
 
 ### ddc-controls-bin
