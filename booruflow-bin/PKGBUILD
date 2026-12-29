@@ -1,4 +1,4 @@
-# Maintainer: Adam Mlady <adam.mlady@elevated.ovh>
+# Maintainer: Adam Mlady <adam.mlady@elevated.red>
 
 pkgname="booruflow-bin"
 pkgdesc="An open-source, cross-platform booru browser and image downloader."

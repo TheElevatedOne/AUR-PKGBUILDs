@@ -1,5 +1,5 @@
 # Maintainer: Jesco Topp <jesco.topp@gmail.com>
-# Maintainer: Adam Mlady <adam.mlady@elevated.ovh>
+# Maintainer: Adam Mlady <adam.mlady@elevated.red>
 
 _pkgname="starnet2"
 pkgname="${_pkgname}-bin"
