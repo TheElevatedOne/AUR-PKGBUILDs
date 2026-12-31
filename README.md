@@ -65,6 +65,7 @@ Collection of the packages I am maintaining on AUR
   - [deepskystacker-git](#deepskystacker-git)
   - [grok-desktop-bin](#grok-desktop-bin)
   - [millennium-bin](#millennium-bin)
+  - [obs-studio-bin](#obs-studio-bin)
   - [starnet2-bin](#starnet2-bin)
 
 ## My Packages
@@ -556,6 +557,16 @@ Collection of the packages I am maintaining on AUR
 - **Github Repository:** https://github.com/SteamClientHomebrew/Millennium
 - **Website:** https://steambrew.app/
 - **Reason for Packaging:** Useful utility for themes/plugins for Steam. Build takes a really long time on my system via the official package.
+
+### obs-studio-bin
+
+[![obs-studio-bin workflow](https://img.shields.io/github/actions/workflow/status/TheElevatedOne/AUR-PKGBUILDs/obs-studio-bin.yml?style=for-the-badge&logo=git&label=obs-studio-bin&labelColor=%23222222)](https://github.com/TheElevatedOne/AUR-PKGBUILDs/actions/workflows/obs-studio-bin.yml) [![obs-studio-bin AUR version](https://img.shields.io/aur/version/obs-studio-bin?style=for-the-badge&logo=archlinux&labelColor=%23111111)](https://aur.archlinux.org/packages/obs-studio-bin)
+
+- ***The official build of OBS Studio for Ubuntu, with Twitch, YouTube and Restream account linking, which the package of Arch does not have.***
+- **Github Repository:** https://github.com/obsproject/obs-studio
+- **Brings Along:** FFmpeg 8 from https://github.com/BtbN/FFmpeg-Builds and the Qt of Ubuntu, because the build does not run with those of Arch.
+- **Website:** https://obsproject.com
+- **Reason for Packaging:** The official build was not on the AUR.
 
 ### starnet2-bin
 
